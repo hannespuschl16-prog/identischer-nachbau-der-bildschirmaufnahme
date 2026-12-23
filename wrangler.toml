@@ -1,0 +1,7 @@
+name = "identischer-nachbau-der-bildschirmaufnahme"
+compatibility_date = "2024-11-01"
+
+# Statische Seite: der ganze Repo-Ordner wird als Assets ausgeliefert.
+# index.html liegt im Hauptordner und wird unter "/" bereitgestellt.
+[assets]
+directory = "."
